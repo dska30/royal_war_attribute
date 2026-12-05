@@ -1,1 +1,0 @@
-print(self.get_text())
